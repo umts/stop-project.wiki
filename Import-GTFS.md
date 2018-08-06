@@ -17,7 +17,8 @@ So, the server should now be up-to-date. Onto running rake tasks on the server.
 6. Perform the following rake tasks:
 - `RAILS_ENV=production SECRET_KEY_BASE=penny bundle exec rake 'routes:import[routes.txt]'`
 - `RAILS_ENV=production SECRET_KEY_BASE=penny bundle exec rake bus_stops_routes:import’`
-I needed to include something for `SECRET_KEY_BASE`, but you might not need to.
+Some things to note:
+The first task requires a `txt` file, but the second one doesn't. Also, I needed to include something for `SECRET_KEY_BASE`, but you might not need to.
 7. Sanity Check (Not necessary, but recommended)
 - `RAILS_ENV=production SECRET_KEY_BASE=bananas bundle exec rails c`
 - Check that there are roughly twice as many `bus_stops_routes` as there are `bus_stops`.
