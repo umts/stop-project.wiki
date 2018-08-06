@@ -1,6 +1,6 @@
 Hi friends,
 
-This is how I import GTFS data! There are several different ways to do so, this is for anyone who needs concrete steps to import.
+This is how I import GTFS data! There are several different ways to do so; this is for anyone who needs concrete steps.
 
 First, deploy to the server if you've made any changes to the relevant rake tasks ([bus stops route import](https://github.com/umts/stop-project/blob/master/lib/tasks/bus_stops_route_creation.rake) or [route import](https://github.com/umts/stop-project/blob/master/lib/tasks/route_import.rake)). Follow these steps to do so:
 
